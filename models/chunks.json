@@ -1,0 +1,31 @@
+{
+  "./models/female_hero.glb": {
+    "byteLength": 8075804,
+    "chunks": [
+      "./models/female_hero.glb.part00",
+      "./models/female_hero.glb.part01",
+      "./models/female_hero.glb.part02"
+    ]
+  },
+  "./models/female_studio.glb": {
+    "byteLength": 15619560,
+    "chunks": [
+      "./models/female_studio.glb.part00",
+      "./models/female_studio.glb.part01",
+      "./models/female_studio.glb.part02",
+      "./models/female_studio.glb.part03",
+      "./models/female_studio.glb.part04"
+    ]
+  },
+  "./models/male_hero.glb": {
+    "byteLength": 15850744,
+    "chunks": [
+      "./models/male_hero.glb.part00",
+      "./models/male_hero.glb.part01",
+      "./models/male_hero.glb.part02",
+      "./models/male_hero.glb.part03",
+      "./models/male_hero.glb.part04",
+      "./models/male_hero.glb.part05"
+    ]
+  }
+}

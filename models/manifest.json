@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28T22:11:00Z",
+  "note": "All texture enhancements are honestly labeled: native 2048px baseColor upscaled via Lanczos + mild unsharp mask to 4096px (NOT native 4K camera scans).",
+  "models": [
+    {
+      "id": "female-hero",
+      "file": "./models/female_hero.glb",
+      "gender": "female",
+      "variant": "photoreal",
+      "label": "Aura \u2014 Female Hero (HY2.1 PBR)",
+      "heightM": 1.69,
+      "groundedMinY": 0.0,
+      "facing": "+Z",
+      "sizeBytes": 8075804,
+      "sizeMB": 7.7,
+      "tris": 40000,
+      "uniqueVerts": 24499,
+      "skins": 1,
+      "bones": 66,
+      "morphTargets": 0,
+      "materials": 1,
+      "materialNames": [
+        "HY21_PBR_SkinHairActivewear"
+      ],
+      "clips": [
+        "Idle",
+        "Walk",
+        "Model walk (catwalk)",
+        "Wave",
+        "Talk with gestures",
+        "Laugh",
+        "Look around"
+      ],
+      "textures": {
+        "baseColor": "4096x4096 JPEG Q92 (enhanced from native 2048x2048 HY2.1)",
+        "metallicRoughness": "4096x4096 lossless PNG, B=0 dielectric (enhanced from native 2048x2048)",
+        "normal": "none (omitted after side-by-side audit showed micro-normal pitting on cheeks)"
+      },
+      "source": "tencent/Hunyuan3D-2.1 PBR + welded normals + satin roughness + torso skin-weight cleanup + ara3d Mixamo 66-bone rig",
+      "license": "Hunyuan3D-2.1 Community License / ara3d CC0 rig",
+      "limitations": [
+        "Single combined material atlas (no separated eye/teeth/hair meshes)",
+        "0 facial morph targets (static painted eyes and lips)",
+        "Fused mitten-style hands on close-up gestures",
+        "Base albedo is native 2048x2048 enhanced to 4096x4096 (not native 4K scan)"
+      ]
+    },
+    {
+      "id": "male-hero",
+      "file": "./models/male_hero.glb",
+      "gender": "male",
+      "variant": "studio",
+      "label": "Kael \u2014 Male Studio (Ara 3D CC0)",
+      "heightM": 1.8,
+      "groundedMinY": 0.0,
+      "facing": "+Z",
+      "sizeBytes": 15850744,
+      "sizeMB": 15.12,
+      "tris": 139220,
+      "uniqueVerts": 77046,
+      "skins": 1,
+      "bones": 164,
+      "morphTargets": 34,
+      "materials": 14,
+      "materialNames": [
+        "Skin",
+        "Mouth",
+        "Skin details",
+        "Eyes",
+        "Eyebrows",
+        "Eyelashes",
+        "Teeth",
+        "Tongue",
+        "Loose shorts fabric",
+        "Loose shorts elastic waistband",
+        "Loose shorts gathered stitching",
+        "Loose shorts white drawstring",
+        "Tank top",
+        "Hair"
+      ],
+      "clips": [
+        "Idle",
+        "Walk",
+        "Model walk (catwalk)",
+        "Wave",
+        "Talk",
+        "Talk with gestures",
+        "Laugh",
+        "Look around"
+      ],
+      "textures": {
+        "skinBaseColor": "4096x4096 JPEG Q88 (enhanced from native 2048x2048 MakeHuman CC0)",
+        "skinRoughness": "2048x2048 lossless PNG, B=0 dielectric (enhanced from native 512x512)",
+        "skinNormal": "1024x1024 seamless procedural micro-pore normal (scale=0.11)",
+        "eyes": "1024x1024 native",
+        "teeth": "2048x2048 native",
+        "tongue": "1024x1024 native",
+        "outfit": "512x512 albedo + 512x512 normal (tank top + drawstring shorts)",
+        "hair": "1024x1024 culturalibre_hair_05 dye"
+      },
+      "source": "Ara 3D Gen v0.34.0 (CC0 MakeHuman data) + satin PBR polish + AuraScaleRoot 1.80m",
+      "license": "CC0 (MakeHuman / Ara 3D Gen data)",
+      "limitations": [
+        "Procedural MakeHuman base geometry (less photographic facial likeness than HY2.1 scan)",
+        "Facial stubble removed (built-in alpha stubble produced speckled mask)",
+        "Skin albedo is native 2048x2048 enhanced to 4096x4096 (not native 4K scan)",
+        "Hair uses alpha-masked layered cards without dedicated normal map"
+      ]
+    },
+    {
+      "id": "female-studio",
+      "file": "./models/female_studio.glb",
+      "gender": "female",
+      "variant": "studio",
+      "label": "Aura Studio \u2014 Female Rig & Morphs (Ara 3D CC0)",
+      "heightM": 1.69,
+      "groundedMinY": 0.0,
+      "facing": "+Z",
+      "sizeBytes": 15619560,
+      "sizeMB": 14.9,
+      "tris": 133272,
+      "uniqueVerts": 72742,
+      "skins": 1,
+      "bones": 164,
+      "morphTargets": 34,
+      "materials": 10,
+      "materialNames": [
+        "Skin",
+        "Mouth",
+        "Skin details",
+        "Eyes",
+        "Eyebrows",
+        "Eyelashes",
+        "Teeth",
+        "Tongue",
+        "Outfit",
+        "Hair"
+      ],
+      "clips": [
+        "Idle",
+        "Walk",
+        "Model walk (catwalk)",
+        "Wave",
+        "Talk",
+        "Talk with gestures",
+        "Laugh",
+        "Look around"
+      ],
+      "textures": {
+        "skinBaseColor": "4096x4096 JPEG Q88 (enhanced from native 2048x2048 MakeHuman CC0)",
+        "skinRoughness": "2048x2048 lossless PNG, B=0 dielectric (enhanced from native 512x512)",
+        "skinNormal": "1024x1024 seamless procedural micro-pore normal (scale=0.11)",
+        "eyes": "1024x1024 native",
+        "teeth": "2048x2048 native",
+        "tongue": "1024x1024 native",
+        "outfit": "512x512 solid albedo + 1024x1024 normal (racer activewear)",
+        "hair": "1024x1024 culturalibre_hair_01 dye + 1024x1024 hair normal"
+      },
+      "source": "Ara 3D Gen v0.34.0 (CC0 MakeHuman data) + satin PBR polish + AuraScaleRoot 1.69m",
+      "license": "CC0 (MakeHuman / Ara 3D Gen data)",
+      "limitations": [
+        "Procedural MakeHuman base geometry (generic studio counterpart vs HY2.1 likeness)",
+        "Skin albedo is native 2048x2048 enhanced to 4096x4096 (not native 4K scan)",
+        "Single combined outfit material (racer top + leggings share Outfit material)"
+      ]
+    }
+  ]
+}
